@@ -1,0 +1,6 @@
+{
+  "name": "KeyDeck",
+  "description": "Turn your Android phone or tablet into a custom Bluetooth HID keyboard with full-screen tactile macro buttons and swipeable key shortcuts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

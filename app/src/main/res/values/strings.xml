@@ -1,0 +1,78 @@
+<resources>
+    <string name="app_name">KeyDeck</string>
+    <string name="app_tagline">Bluetooth Custom Keyboard</string>
+
+    <!-- Status & Connection -->
+    <string name="bt_status_connected">Connected</string>
+    <string name="bt_status_connecting">Connecting…</string>
+    <string name="bt_status_waiting">Ready to Pair</string>
+    <string name="bt_status_registering">Starting HID…</string>
+    <string name="bt_status_off">Bluetooth Off</string>
+    <string name="bt_status_permission_needed">Allow Bluetooth</string>
+    <string name="bt_status_unsupported_api">Needs Android 9+</string>
+    <string name="bt_status_no_radio">No Bluetooth Radio</string>
+    <string name="bt_status_disconnected">Disconnected</string>
+
+    <!-- Actions -->
+    <string name="action_bluetooth_setup">Bluetooth</string>
+    <string name="action_edit_key">Edit key</string>
+    <string name="action_all_keys">All keys</string>
+    <string name="action_add_key">Add key</string>
+    <string name="action_focus_mode">Focus mode</string>
+    <string name="action_exit_focus">Exit Focus</string>
+    <string name="action_save">Save Key</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_connect">Connect</string>
+    <string name="action_disconnect">Disconnect</string>
+    <string name="action_turn_on_bt">Turn On Bluetooth</string>
+    <string name="action_grant_permissions">Grant Bluetooth Access</string>
+    <string name="action_make_discoverable">Make Discoverable</string>
+    <string name="action_open_bt_settings">Open Settings</string>
+    <string name="action_start_hid">Start Keyboard Mode</string>
+    <string name="action_stop_hid">Stop Keyboard Mode</string>
+    <string name="action_restore_pack">Load Video Editor Pack</string>
+
+    <!-- Labels & Hints -->
+    <string name="hint_tap_anywhere">TAP OR HOLD ANYWHERE</string>
+    <string name="hint_key_active">PRESSED</string>
+    <string name="hint_swipe_more">Swipe to switch keys</string>
+    <string name="cd_previous_key">Previous key</string>
+    <string name="cd_next_key">Next key</string>
+    <string name="cd_keycap_surface">Custom key button</string>
+    <string name="cd_bt_status">Bluetooth connection status</string>
+
+    <!-- Editor Sheet -->
+    <string name="editor_title_new">New Custom Key</string>
+    <string name="editor_title_edit">Edit Custom Key</string>
+    <string name="editor_field_label">Button Label</string>
+    <string name="editor_field_label_hint">e.g. CUT, PLAY, UNDO</string>
+    <string name="editor_field_subtitle">Description (Optional)</string>
+    <string name="editor_field_subtitle_hint">e.g. Timeline Razor Tool</string>
+    <string name="editor_section_presets">Quick Presets</string>
+    <string name="editor_section_modifiers">Modifiers</string>
+    <string name="editor_section_primary_key">Key</string>
+    <string name="editor_section_color">Keycap Accent</string>
+    <string name="editor_error_empty_label">Enter a button label</string>
+
+    <!-- Deck Manager Sheet -->
+    <string name="deck_title">Saved Keys</string>
+    <string name="deck_subtitle">Tap any keycap to load it full screen</string>
+
+    <!-- Bluetooth Sheet -->
+    <string name="bt_sheet_title">Bluetooth Keyboard</string>
+    <string name="bt_sheet_subtitle">Pair directly with Windows, Mac, Linux, or Tablet — no PC software required.</string>
+    <string name="bt_paired_devices">Paired Devices</string>
+    <string name="bt_no_paired_devices">No paired devices yet. Tap Make Discoverable and pair this phone from your computer Bluetooth settings.</string>
+    <string name="bt_last_report">Last HID Report</string>
+    <string name="bt_report_idle">IDLE · 0x00 · 0x00</string>
+    <string name="bt_guide_title">Quick Pairing Guide</string>
+    <string name="bt_guide_step_1">1. Allow Bluetooth and start Keyboard Mode above.</string>
+    <string name="bt_guide_step_2">2. Tap Make Discoverable, then pair this device in your computer Bluetooth settings.</string>
+    <string name="bt_guide_step_3">3. Tap the paired computer below if it does not auto-connect. Press anywhere on screen to type!</string>
+    <string name="bt_no_radio_notice">This device does not have an active Bluetooth radio. You can still design, customize, swipe, and test your full-screen buttons here; connect on an Android 9+ phone or tablet to send real keystrokes.</string>
+    <string name="bt_unsupported_api_notice">Bluetooth HID Keyboard Mode requires Android 9 (API 28) or newer.</string>
+    <string name="bt_permission_notice">Nearby devices permission is required to advertise as a Bluetooth keyboard and connect to your paired computer.</string>
+    <string name="bt_off_notice">Turn on Bluetooth to make this device discoverable as a keyboard.</string>
+    <string name="bt_connected_to_prefix">Connected to</string>
+</resources>
